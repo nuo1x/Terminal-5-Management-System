@@ -1,3 +1,19 @@
+Declaration: To the best of my ability, I only remember Hong Yi and I using ChatGPT as the main AI tool for this project. Looking back at the timeline, ChatGPT released the following models:
+- ChatGPT 4.5 (Research Preview)
+- ChatGPT 4o
+- ChatGPT 4o Mini
+- ChatGPT 4
+
+- ChatGPT o3 mini
+- ChatGPT o3 mini-high
+- ChatGPT o1
+
+I believe ChatGPT was frontier AI model at that time, and both Hong Yi and I utilised only frontier models for the best quality. We may have used other AI tools, but ChatGPT was definitely the main tool.
+
+As students, o1 Pro was definitely beyond our reach (Both of us subscribed to ChatGPT Plus). I would like to reassure, whoever viewing this repository, the code may have been written with AI, but the logic was thoroughly developed by Hong Yi and I. All commits are public. Please inspect the commits to view how much work each of us has done. Thank you.
+
+AI Generated Summary:
+
 # FlightApp - Terminal 5 Management System
 
 ## Release Notes (v1)
